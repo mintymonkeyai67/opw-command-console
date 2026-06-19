@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPW Console v0.3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --bg: #09090b;
+            --card: #121214;
+            --accent: #7c3aed;
+            --text: #f4f4f5;
+        }
+        body { background-color: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; }
+        .card { background: var(--card); border: 1px solid #27272a; border-radius: 12px; }
+        .control-btn { 
+            background: #18181b; border: 1px solid #3f3f46; 
+            transition: all 0.2s ease;
+        }
+        .control-btn:hover { border-color: var(--accent); background: #27272a; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="mb-10 flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold text-white">Console v0.3</h1>
+                <p class="text-zinc-500 uppercase tracking-widest text-[10px]">Autonomous Trade Authority</p>
+            </div>
+            <div class="px-3 py-1 bg-emerald-950 text-emerald-400 text-[10px] rounded-full border border-emerald-900 uppercase">Live Global Gateway</div>
+        </header>
+
+        <!-- Metrics Row -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="card p-5">
+                <p class="text-zinc-500 text-[10px] uppercase">Daily Revenue</p>
+                <p class="text-2xl font-bold mt-1">$42.50</p>
+            </div>
+            <div class="card p-5">
+                <p class="text-zinc-500 text-[10px] uppercase">Growth</p>
+                <p class="text-2xl font-bold mt-1 text-emerald-400">+42%</p>
+            </div>
+            <div class="card p-5">
+                <p class="text-zinc-500 text-[10px] uppercase">Assets</p>
+                <p class="text-2xl font-bold mt-1">12/50</p>
+            </div>
+            <div class="card p-5">
+                <p class="text-zinc-500 text-[10px] uppercase">System</p>
+                <p class="text-2xl font-bold mt-1 text-purple-400">Stable</p>
+            </div>
+        </div>
+
+        <!-- Main Workspace -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Controls -->
+            <div class="card p-6">
+                <h2 class="text-xs font-bold text-zinc-400 mb-6 uppercase">Control Center</h2>
+                <div class="grid grid-cols-1 gap-3">
+                    <button class="control-btn p-4 rounded text-sm w-full text-left">🔄 Force Global Sync</button>
+                    <button class="control-btn p-4 rounded text-sm w-full text-left">📈 Scale Keyword Engine</button>
+                    <button class="control-btn p-4 rounded text-sm w-full text-left">🚀 Launch Social Assets</button>
+                    <button class="control-btn p-4 rounded text-sm w-full text-left">⚙️ Agent Diagnostics</button>
+                </div>
+            </div>
+
+            <!-- Agent Logs -->
+            <div class="card p-6 col-span-2">
+                <h2 class="text-xs font-bold text-zinc-400 mb-6 uppercase">Agent Activity Feed</h2>
+                <div class="space-y-4 font-mono text-[11px] text-zinc-400">
+                    <div class="flex gap-4 p-2 bg-zinc-900/50 rounded"><span>[09:22:10]</span><span class="text-purple-400">GROWTH HACKER</span><span>Indexing success: 3 new LinkedIn posts live.</span></div>
+                    <div class="flex gap-4 p-2 bg-zinc-900/50 rounded"><span>[09:21:45]</span><span class="text-emerald-400">ANALYST</span><span>Detected spike in \"HVAC ERP\" intent.</span></div>
+                    <div class="flex gap-4 p-2 bg-zinc-900/50 rounded"><span>[09:18:02]</span><span class="text-blue-400">OPERATOR</span><span>Deploying roadmap expansion v0.12.</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
